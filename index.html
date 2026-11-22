@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trichobio-Granul | Good Fertilizer, Great Head Starts</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Link ke file CSS terpisah -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- =========================================
+         HEADER
+         ========================================= -->
+    <header>
+        <div class="container navbar">
+            <a href="#" class="brand-logo">Trichobio-Granul</a>
+            
+            <ul class="nav-links">
+                <li><a href="#the-product">The Product</a></li>
+                <li><a href="#shop">Shop</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <a href="#shop">Sign in</a>
+                <button class="cart-btn" onclick="showCartAlert()">Cart (<span id="cart-count">0</span>)</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- =========================================
+         SECTION 1: HERO SECTION
+         ========================================= -->
+    <section class="container hero">
+        <div class="hero-content">
+            <span class="hero-badge">Made for your next big thing</span>
+            <h1 class="hero-title">Good fertilizer.<br>Great head starts.</h1>
+            <p class="hero-desc">
+                This fertilizer is different from others because we use kitchen scraps and add <strong>*Trichoderma*</strong>, which further strengthens it.
+            </p>
+            <a href="#the-product" class="btn-primary">Product ↗</a>
+            <p class="hero-meta">One-time purchase &bull; Yours forever &bull; Ready in minutes</p>
+        </div>
+
+        <div class="hero-visual">
+            <span class="visual-label-top">THE PRODUCT</span>
+            
+            <!-- Box Showcase dengan Foto Asli Kemasan -->
+            <div class="product-showcase-box">
+                <img src="assets/gambar haidar.png" alt="Trichobio-Granul Product" class="hero-product-img">
+            </div>
+
+            <!-- Kartu Floating Logo di Kiri Bawah -->
+            <div class="floating-logo-card">
+                <span>LOGO OF THE PRODUCT</span>
+                <div class="logo-emblem">
+                    <img src="assets/logo haidar.png">
+                </div>
+            </div>
+
+            <span class="tag-pill-bottom">FERTILIZER</span>
+        </div>
+    </section>
+
+    <!-- =========================================
+         SECTION 2: PENJELASAN PRODUK
+         ========================================= -->
+    <section id="the-product" class="about-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Keunggulan Formulasi</span>
+                <h2 class="section-title">Tanah Sehat, Pertanian Maju</h2>
+                <p style="color: var(--forest-muted);">
+                    Trichobio-Granul adalah pembenah tanah granul berbasis biochar sekam padi dan limbah organik dapur yang diperkaya dengan jamur hayati <em>Trichoderma</em> untuk mendukung fase awal agribisnis hortikultura.
+                </p>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🌱</div>
+                    <h3>Menyuburkan Tanah</h3>
+                    <p>Mengembalikan unsur hara makro dan mikro secara alami dari olahan limbah organik terfermentasi.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">💧</div>
+                    <h3>Menjaga Kelembapan</h3>
+                    <p>Kandungan biochar sekam padi mampu mengikat air lebih lama di sekitar perakaran tanaman.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">🛡️</div>
+                    <h3>Trichoderma Alami</h3>
+                    <p>Melindungi akar tanaman dari serangan jamur patogen dan mempercepat pertumbuhan tunas baru.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">♻️</div>
+                    <h3>Ramah Lingkungan</h3>
+                    <p>100% bahan organik daur ulang yang aman bagi ekosistem tanah dalam jangka panjang.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================================
+         SECTION 3: PEMBELIAN PRODUK
+         ========================================= -->
+    <section id="shop" class="shop-section">
+        <div class="container">
+            <div class="purchase-wrapper">
+                <div class="purchase-image">
+                    <img src="assets/gambar haidar.png" alt="Trichobio-Granul Purchase" class="shop-product-img">
+                    <p style="margin-top: 20px; font-size: 0.85rem; color: var(--emerald); font-weight: 600;">
+                        ✓ Stok Tersedia &bull; Siap Kirim Seluruh Indonesia
+                    </p>
+                </div>
+
+                <div class="purchase-details">
+                    <span class="section-subtitle">Official Store</span>
+                    <h2>Trichobio-Granul Organic</h2>
+                    <span class="price-tag" id="product-price">Rp 9.700</span>
+                    
+                    <p style="color: var(--forest-muted); font-size: 0.95rem; margin-bottom: 24px;">
+                        Cocok untuk tanaman hortikultura, sayuran, buah-buahan, maupun tanaman hias pekarangan.
+                    </p>
+
+                    <div class="variant-group">
+                        <span class="variant-label">Pilih Ukuran Kemasan:</span>
+                        <div class="variant-options">
+                            <button class="variant-btn active" onclick="selectVariant(this, 9700, '1 Kg')">1 Kg</button>
+                            <button class="variant-btn" onclick="selectVariant(this, 48500, '5 Kg')">5 Kg</button>
+                            <button class="variant-btn" onclick="selectVariant(this, 95000, '10 Kg')">10 Kg</button>
+                        </div>
+                    </div>
+
+                    <div class="quantity-control">
+                        <span class="variant-label" style="margin-bottom: 0;">Jumlah:</span>
+                        <div class="qty-box">
+                            <button onclick="updateQty(-1)">-</button>
+                            <span id="qty-value">1</span>
+                            <button onclick="updateQty(1)">+</button>
+                        </div>
+                    </div>
+
+                    <button class="btn-primary btn-buy" onclick="addToCart()">
+                        + Tambah ke Keranjang
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================================
+         FOOTER
+         ========================================= -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <a href="#" class="footer-brand">Trichobio-Granul</a>
+                    <p class="footer-desc">
+                        Inovasi pupuk organik granul berbasis biochar dan Trichoderma untuk pertanian berkelanjutan dan tanah yang lebih sehat.
+                    </p>
+                </div>
+
+                <div>
+                    <h4 class="footer-title">Navigasi</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Beranda</a></li>
+                        <li><a href="#the-product">Keunggulan Produk</a></li>
+                        <li><a href="#shop">Beli Sekarang</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="footer-title">Hubungi Kami</h4>
+                    <ul class="footer-links">
+                        <li>Email: Trichobio-Granul@gmail.com</li>
+                        <li>WhatsApp: +62 852-1394-3109</li>
+                        <li>Jawa Timur, Indonesia</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <span>&copy; 2026 Trichobio-Granul. All rights reserved.</span>
+                <span>Emerald &bull; Forest &bull; Ivory Edition</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Notifikasi Pop-up -->
+    <div id="toast" class="toast">Produk berhasil ditambahkan ke keranjang!</div>
+
+    <!-- =========================================
+         JAVASCRIPT INTERAKTIF
+         ========================================= -->
+    <script>
+        let currentPrice = 35000;
+        let currentSize = '1 Kg';
+        let quantity = 1;
+        let cartTotalItems = 0;
+
+        function formatRupiah(angka) {
+            return 'Rp ' + angka.toLocaleString('id-ID');
+        }
+
+        function selectVariant(button, price, size) {
+            document.querySelectorAll('.variant-btn').forEach(btn => {
+                btn.classList.remove('active');
+            });
+            button.classList.add('active');
+            
+            currentPrice = price;
+            currentSize = size;
+            document.getElementById('product-price').innerText = formatRupiah(currentPrice * quantity);
+        }
+
+        function updateQty(change) {
+            quantity += change;
+            if (quantity < 1) quantity = 1;
+            
+            document.getElementById('qty-value').innerText = quantity;
+            document.getElementById('product-price').innerText = formatRupiah(currentPrice * quantity);
+        }
+
+        function addToCart() {
+            cartTotalItems += quantity;
+            document.getElementById('cart-count').innerText = cartTotalItems;
+
+            const toast = document.getElementById('toast');
+            toast.innerText = `✓ ${quantity}x Trichobio-Granul (${currentSize}) masuk ke keranjang!`;
+            toast.classList.add('show');
+
+            setTimeout(() => {
+                toast.classList.remove('show');
+            }, 3000);
+        }
+
+        function showCartAlert() {
+            if (cartTotalItems === 0) {
+                alert('Keranjang Anda masih kosong. Silakan pilih kemasan di bagian Shop!');
+            } else {
+                alert(`Anda memiliki ${cartTotalItems} item Trichobio-Granul di keranjang. Siap melanjutkan ke pembayaran?`);
+            }
+        }
+    </script>
+</body>
+</html>
